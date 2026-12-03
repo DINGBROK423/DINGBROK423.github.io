@@ -1,0 +1,4 @@
+- title: 清华StarryOS开发日志
+  path: development_log.html
+  category: 实习日志
+  description: 记录内核模块按需加载与 FUSE 的开发过程。
