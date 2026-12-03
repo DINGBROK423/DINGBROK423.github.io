@@ -1,7 +1,7 @@
 ---
 layout: post
 id: development_log
-title: 清华OS实习开发日志
+title: 清华StarryOS开发日志
 next: week1
 --- 
 

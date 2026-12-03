@@ -3,17 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
+title: DING_STARING
 subtitle: ''
-description: ''
-keywords:
-author: John Doe
-language: en
+description: DING_STARING 的个人主页，记录操作系统开发、StarryOS 实习项目和技术笔记。
+keywords: StarryOS, 操作系统, 内核开发, Rust
+author: DING_STARING
+language: zh-CN
 timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://dingbrok423.github.io
 permalink: :title.html
 permalink_defaults:
 pretty_urls:

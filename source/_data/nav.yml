@@ -1,7 +1,8 @@
 - title: Log
   items:
   - id: development_log
-    title: 清华OS实习开发日志
+    title: 清华StarryOS开发日志
+    href: /development_log.html
   - id: week1
     title: Week 1
   - id: week2
